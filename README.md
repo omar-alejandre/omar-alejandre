@@ -1,16 +1,31 @@
-## Hi there 👋
+# ¡Hola! Soy Omar 👋
 
-<!--
-**pazangel/pazangel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante apasionado por los sistemas embebidos, la programación de bajo nivel y Linux.
 
-Here are some ideas to get you started:
+Me gusta entender cómo funcionan las cosas desde el hardware hasta el software, especialmente la memoria, los microcontroladores y los protocolos de comunicación.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías que he utilizado
+
+- C
+- C++
+- Arduino
+- STM32
+- ESP32
+- Linux
+- Python
+- Git y GitHub
+
+## 📚 Actualmente estudiando
+
+- Programación de bajo nivel
+- Sistemas embebidos
+- Arquitectura de computadoras
+- C
+
+## 🔍 Temas que me interesan
+
+- Unix
+- Rust
+- Sistemas Operativos
+  
+> No solo quiero que mi código funcione; quiero entender por qué funciona.
