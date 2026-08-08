@@ -1,4 +1,8 @@
+<div align="center">
+
 # ¡Hola! Soy Omar 👋
+
+</div>
 
 Soy estudiante apasionado por los sistemas embebidos, la programación de bajo nivel y Linux.
 
