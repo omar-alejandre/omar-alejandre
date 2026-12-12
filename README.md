@@ -2,11 +2,32 @@
 
 # ¡Hola! Soy Omar 👋
 
+### Estudiante de Ingeniería en Sistemas Computacionales
+
+*No solo quiero que mi código funcione; quiero entender por qué funciona.*
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
 </div>
+
+---
+
+## 👨‍💻 Sobre mí
 
 Soy estudiante apasionado por los sistemas embebidos, la programación de bajo nivel y Linux.
 
 Me gusta entender cómo funcionan las cosas desde el hardware hasta el software, especialmente la memoria, los microcontroladores y los protocolos de comunicación.
+
+## 🎯 Lo que busco
+
+Realizar mis **residencias profesionales** trabajando directamente con microcontroladores y hardware embebido.
 
 ## 🛠️ Tecnologías que he utilizado
 
@@ -30,6 +51,12 @@ Me gusta entender cómo funcionan las cosas desde el hardware hasta el software,
 
 - Unix
 - Rust
-- Sistemas Operativos
-  
-> No solo quiero que mi código funcione; quiero entender por qué funciona.
+- Sistemas operativos
+
+---
+
+<div align="center">
+
+⭐ Todos mis proyectos están en mis repositorios. Algunos son sencillos, pero sigo aprendiendo y mejorando constantemente.
+
+</div>
