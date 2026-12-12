@@ -57,6 +57,6 @@ Realizar mis **residencias profesionales** trabajando directamente con microcont
 
 <div align="center">
 
-⭐ Todos mis proyectos están en mis repositorios. Algunos son sencillos, pero sigo aprendiendo y mejorando constantemente.
+⭐ Todos mis proyectos están en mis repositorios. Considero que son sencillos, pero sigo aprendiendo y mejorando constantemente.
 
 </div>
