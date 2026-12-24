@@ -55,6 +55,11 @@ Realizar mis **residencias profesionales** trabajando directamente con microcont
 - Sistemas operativos
 
 ---
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omar-alejandre/omar-alejandre/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omar-alejandre/omar-alejandre/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man comiendo mis contribuciones de GitHub" src="https://raw.githubusercontent.com/omar-alejandre/omar-alejandre/output/pacman-contribution-graph.svg" />
+</picture>
 
 <div align="center">
 
