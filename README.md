@@ -18,6 +18,10 @@
 
 </div>
 
+<p align="center">
+  <img src="Recuros/chip-pixel-mcu-led.svg" alt="Chip MCU con un LED parpadeando" width="200">
+</p>
+
 ---
 
 ## 👨‍💻 Sobre mí
