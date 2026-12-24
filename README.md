@@ -41,6 +41,12 @@ Realizar mis **residencias profesionales** trabajando directamente con microcont
 - Python
 - Git y GitHub
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omar-alejandre&layout=compact&theme=tokyonight&locale=es" alt="Lenguajes más usados" />
+  <br />
+  <sub>El C++ de esta gráfica es, en su mayor parte, de proyectos con Arduino y ESP32.</sub>
+</p>
+
 ## 📚 Actualmente estudiando
 
 - Programación de bajo nivel
