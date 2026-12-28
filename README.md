@@ -32,7 +32,7 @@ Me gusta entender cómo funcionan las cosas desde el hardware hasta el software,
 
 ## 🎯 Lo que busco
 
-Realizar mis **residencias profesionales** trabajando directamente con microcontroladores y hardware embebido.
+**Trabajar** directamente con microcontroladores y hardware embebido.
 
 ## 🛠️ Tecnologías que he utilizado
 
