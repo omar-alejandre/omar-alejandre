@@ -1,0 +1,52 @@
+name: Generar tarjeta de lenguajes
+
+on:
+  schedule:
+    - cron: '23 6 * * *'   # una vez al día (06:23 UTC)
+  workflow_dispatch:        # permite ejecutarlo a mano desde la pestaña Actions
+
+# Este workflow necesita escribir en el repo para subir el SVG a su rama.
+# (Es un permiso solo de este workflow; el valor general del repo no cambia.)
+permissions:
+  contents: write
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Descargar el repo
+        uses: actions/checkout@v4
+
+      - name: Generar el SVG
+        run: python3 .github/scripts/top_langs.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Se guarda en la rama "stats" y NO en "output" porque el workflow del
+      # Pac-Man reescribe "output" completa y se llevaría este archivo.
+      - name: Publicar en la rama stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git fetch origin stats || true
+          if git show-ref --verify --quiet refs/remotes/origin/stats; then
+            # La rama ya existe: la abrimos en una carpeta aparte
+            git worktree add -B stats ../stats origin/stats
+          else
+            # Primera vez: creamos la rama vacía
+            git worktree add --detach ../stats
+            (cd ../stats && git checkout --orphan stats && git rm -rf . >/dev/null)
+          fi
+
+          cp dist/top-langs.svg ../stats/top-langs.svg
+          cd ../stats
+          git add top-langs.svg
+
+          if git diff --cached --quiet; then
+            echo "La tarjeta no cambió, no hay nada que subir."
+          else
+            git commit -m "Actualizar tarjeta de lenguajes"
+            git push origin stats
+          fi
