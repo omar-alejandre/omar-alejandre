@@ -46,7 +46,7 @@ Me gusta entender cómo funcionan las cosas desde el hardware hasta el software,
 - Git y GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omar-alejandre&layout=compact&theme=tokyonight&locale=es" alt="Lenguajes más usados" />
+    <img src="https://raw.githubusercontent.com/omar-alejandre/omar-alejandre/stats/top-langs.svg" alt="Lenguajes más usados" width="400" />
   <br />
   <sub>El C++ de esta gráfica es, en su mayor parte, de proyectos con Arduino y ESP32.</sub>
 </p>
